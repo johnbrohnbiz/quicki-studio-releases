@@ -61,18 +61,8 @@ You need a Mac with Apple silicon (M1 or newer), macOS 14 or newer, and 25 GB of
 - Editing happens on your computer. When you use an online AI, it gets your request and the text of your video, and also frames or short clips if you ask it to watch.
 - While the beta is free, Studio sends simple usage numbers: how long it works, how many edits and exports, errors, and what computer it runs on. Nothing from your videos, no name, no email. It asks first, and the beta does not work without a yes. More in the [privacy policy](https://quicki.cc/privacy.html).
 
-## Thank you, ArtCraft
-
-Part of the inspiration for Studio came from [ArtCraft](https://getartcraft.com/) and its community of artists. And not only inspiration: Studio stands on their open-source work. The editor inside grew from [FilmCraft](https://github.com/storytold/filmcraft), and the app around it from [ArtCraft Launcher](https://github.com/storytold/craft-launcher).
-
-They built something great and shared it with everyone. Without them, Studio would not be what it is today. If you like open creative tools, go see what they make: [getartcraft.com](https://getartcraft.com/) · [GitHub](https://github.com/storytold/artcraft)
-
-<sub>FilmCraft: Copyright (c) 2026 ArtCraft Team and the FilmCraft contributors. License: <a href="https://github.com/storytold/filmcraft/blob/main/LICENSE-MIT">MIT</a> or <a href="https://github.com/storytold/filmcraft/blob/main/LICENSE-APACHE">Apache-2.0</a>, <a href="https://github.com/storytold/filmcraft/blob/main/NOTICE">notices</a>.</sub>
-
-<sub>ArtCraft Launcher: Copyright (c) 2026 ArtCraft Team and the ArtCraft Launcher contributors. License: <a href="https://github.com/storytold/craft-launcher/blob/main/LICENSE-MIT">MIT</a> or <a href="https://github.com/storytold/craft-launcher/blob/main/LICENSE-APACHE">Apache-2.0</a>, <a href="https://github.com/storytold/craft-launcher/blob/main/NOTICE">notices</a>.</sub>
-
-<sub>ArtCraft is a trademark of the ArtCraft Team. quicki.cc Studio is a separate product, not made or endorsed by them.</sub>
-
 ---
+
+<sub>Thanks to <a href="https://getartcraft.com/">ArtCraft</a> and <a href="https://github.com/storytold/filmcraft">FilmCraft</a>: the timeline code comes from them, and we made a lot of our own changes on top. Their notices: <a href="https://github.com/storytold/filmcraft/blob/main/NOTICE">FilmCraft</a>, <a href="https://github.com/storytold/craft-launcher/blob/main/NOTICE">ArtCraft Launcher</a>.</sub>
 
 <sub>Adobe and Premiere Pro are trademarks of Adobe. quicki.cc is not an Adobe product.</sub>
