@@ -1,0 +1,45 @@
+name: Update the front page
+
+# Writes the latest release's version into README.md, and switches the Mac part once a .dmg is there.
+# The daily run is for a file added to a release that is already out: GitHub sends no event for that.
+on:
+  release:
+    types: [published, released, edited]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme
+
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Update README.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG="$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)"
+          ASSETS="$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '.assets[].name')"
+          export TAG ASSETS
+          python3 .github/readme/update.py
+      - name: Commit if something changed
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- README.md; then
+            echo "Nothing to update"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'docs: match the front page to the latest release' -- README.md
+          git push origin HEAD:main
