@@ -57,9 +57,11 @@ You need a Mac with Apple silicon (M1 or newer), macOS 14 or newer, and 25 GB of
 
 ## Good to know
 
-- Studio is in beta. Something went wrong? Write to [support@quicki.cc](mailto:support@quicki.cc).
-- Editing happens on your computer. When you use an online AI, it gets your request and the text of your video, and also frames or short clips if you ask it to watch.
-- While the beta is free, Studio sends simple usage numbers: how long it works, how many edits and exports, errors, and what computer it runs on. Nothing from your videos, no name, no email. It asks first, and the beta does not work without a yes. More in the [privacy policy](https://quicki.cc/privacy.html).
+- **Something went wrong?** Studio is in beta, so it can happen. Press the bug button at the top right of Studio, next to the settings gear, and tell us about it right there. You can read the whole report before you send it. Or write to [support@quicki.cc](mailto:support@quicki.cc).
+- **We can't see your data.** The author of Studio has no access to your computer, your videos or your projects. We get only the reports you send yourself and the anonymous usage numbers described below.
+- **Editing happens on your computer.** When you use an online AI, it gets your request and the text of your video, and also frames or short clips if you ask it to watch. With Pro, our server can watch the video for you: it gets short clips without sound and deletes each one as soon as it has answered.
+- **There will always be a free version.** Editing by hand and the chat with your own AI are free. The extras, where AI makes the decisions for you, come with a **quicki.cc Pro** key.
+- **Usage numbers.** The beta sends simple anonymous numbers: how long Studio works, how many edits and exports, errors, and what computer it runs on. Nothing from your videos, no name, no email. It asks first, and the beta does not work without a yes. More in the [privacy policy](https://quicki.cc/privacy.html).
 
 ---
 
