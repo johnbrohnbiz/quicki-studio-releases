@@ -25,7 +25,7 @@ Try saying:
 - "Cut the last 20 seconds."
 - "Bleep all the swearing."
 
-**Love editing by hand?** Tracks, color, sound, keyframes, captions and export are all there. It is built on [FilmCraft](https://github.com/storytold/filmcraft), and we keep reshaping it so the timeline, tools and shortcuts feel familiar if you come from Premiere Pro.
+**Love editing by hand?** Tracks, color, sound, keyframes, captions and export are all there. Studio is built on [FilmCraft](https://github.com/storytold/filmcraft), and we keep reshaping it so the timeline, tools and shortcuts feel familiar if you come from Premiere Pro.
 
 Editing is free, with no watermarks and no limit on length. The chat works with your own AI: Claude, ChatGPT, Gemini or a model on your computer. A **quicki.cc Pro** key adds the part where AI makes the decisions and puts together the whole edit for you.
 
