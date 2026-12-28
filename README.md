@@ -14,7 +14,7 @@
 
 ## What it is
 
-quicki.cc Studio is a video editor you direct by voice or text. You say what you want, and AI does the hands-on work right in your open project. No second program, no separate copy to compare. Don't like it? Press Ctrl+Z (⌘Z on a Mac).
+quicki.cc Studio is a video editor you direct by voice or text, or edit by hand if that is what you enjoy. You say what you want, and AI does the hands-on work right in your open project. No second program, no separate copy to compare. Don't like it? Press Ctrl+Z (⌘Z on a Mac).
 
 We call it a **video harness**. The AI is the strong one, and the harness lets you steer it. **You're the head. AI is the hands.**
 
@@ -25,7 +25,9 @@ Try saying:
 - "Cut the last 20 seconds."
 - "Bleep all the swearing."
 
-You can also do everything by hand: tracks, color, sound, keyframes, captions and export are all there. Editing is free, with no watermarks and no limit on length. The chat works with your own AI: Claude, ChatGPT, Gemini or a model on your computer. A **quicki.cc Pro** key adds the part where AI makes the decisions and puts together the whole edit for you.
+**Love editing by hand?** Tracks, color, sound, keyframes, captions and export are all there. It is built on [FilmCraft](https://github.com/storytold/filmcraft), and we keep reshaping it so the timeline, tools and shortcuts feel familiar if you come from Premiere Pro.
+
+Editing is free, with no watermarks and no limit on length. The chat works with your own AI: Claude, ChatGPT, Gemini or a model on your computer. A **quicki.cc Pro** key adds the part where AI makes the decisions and puts together the whole edit for you.
 
 Your original recordings are never changed.
 
