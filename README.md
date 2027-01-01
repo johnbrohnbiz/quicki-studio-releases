@@ -1,4 +1,4 @@
-<h1 align="center">quicki.cc Studio <!-- version:start -->0.3.1128<!-- version:end --> — Video Harness</h1>
+<h1 align="center">quicki.cc Studio <!-- version:start -->0.3.1133<!-- version:end --> — Video Harness</h1>
 
 <p align="center"><b>Tell it what to change. Watch it edit.</b></p>
 
